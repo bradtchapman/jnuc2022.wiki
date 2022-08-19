@@ -17,7 +17,7 @@ https://www.gnu.org/software/bash/manual/html_node/Redirections.html
 **Sed, awk, regex examples**  
 https://eriqande.github.io/eca-bioinf-handbook/sed-awk-and-regular-expressions.html
 
-## Resources specific to Amazon Web Services
+## For Amazon Web Services (AWS)
 
 **Policies and Permissions in IAM**  
 https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies.html
