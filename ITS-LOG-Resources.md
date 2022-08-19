@@ -1,7 +1,4 @@
-# ITS-LOG: Documentation Resources
-This page contains links to documentation that helped me to create this project.  
-
-## Resources for Jamf & Scripting
+## For Jamf & General Scripting
 
 **SwiftDialog by Bart Reardon**  
 https://github.com/bartreardon/swiftDialog
