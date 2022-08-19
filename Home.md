@@ -1,5 +1,3 @@
-# JNUC 2022: ITS-LOG
-
 Here are additional resources for your own edification on how ITS-LOG was made.  None of these are required to implement.
 
 ## For Jamf & General Scripting
